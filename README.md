@@ -23,7 +23,7 @@ This project is a React-based implementation of a product listing page with dyna
 
     ```bash
     git clone <your-repo-url>
-    cd homerun-cart-assignment
+    cd MohitVerma-HomeRun-Assignment
     ```
 
 2.  **Install dependencies:**
