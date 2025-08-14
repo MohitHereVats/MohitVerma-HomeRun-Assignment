@@ -22,7 +22,7 @@ This project is a React-based implementation of a product listing page with dyna
 1.  **Clone the repository:**
 
     ```bash
-    git clone <your-repo-url>
+    git clone https://github.com/MohitHereVats/MohitVerma-HomeRun-Assignment.git
     cd MohitVerma-HomeRun-Assignment
     ```
 
