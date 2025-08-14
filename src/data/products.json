@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Premium Portland Cement",
+    "price": 450,
+    "mrp": 520,
+    "image": "https://m.media-amazon.com/images/I/41eIEF3CKAL.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Ultra Tech Cement Bag",
+    "price": 380,
+    "mrp": 440,
+    "image": "https://m.media-amazon.com/images/I/71boHPqP+8L._AC_UL640_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": 3,
+    "name": "ACC Gold Water Resistant",
+    "price": 520,
+    "mrp": 580,
+    "image": "https://m.media-amazon.com/images/I/41hOP4OBGkL.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Ambuja Plus Cement",
+    "price": 480,
+    "mrp": 540,
+    "image": "https://m.media-amazon.com/images/I/418VhYuXFhL.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Shree Cement",
+    "price": 390,
+    "mrp": 450,
+    "image": "https://5.imimg.com/data5/SELLER/Default/2023/9/346087606/YA/WZ/BS/112277091/super-shree-ultra-cement.jpeg"
+  }
+]
